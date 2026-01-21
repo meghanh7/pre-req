@@ -1,2 +1,3 @@
 # pre-req
-started: 1-21-26
+1-21-2026
+first assignment of Programming in Python course
